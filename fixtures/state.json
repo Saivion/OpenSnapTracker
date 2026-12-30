@@ -1,0 +1,158 @@
+{
+  "CollectionState.json": {
+    "ServerState": {
+      "Cards": [
+        {
+          "CardDefId": "Elektra"
+        },
+        {
+          "CardDefId": "KingEitri"
+        },
+        {
+          "CardDefId": "NicholasScratch"
+        },
+        {
+          "CardDefId": "Yondu"
+        },
+        {
+          "CardDefId": "Zero"
+        },
+        {
+          "CardDefId": "CaptainBritain"
+        },
+        {
+          "CardDefId": "Dagger"
+        },
+        {
+          "CardDefId": "Dazzler"
+        },
+        {
+          "CardDefId": "Lockheed"
+        },
+        {
+          "CardDefId": "MisterSinister"
+        },
+        {
+          "CardDefId": "ShadowKing"
+        },
+        {
+          "CardDefId": "SwordMaster"
+        }
+      ],
+      "Decks": [
+        {
+          "Cards": [
+            {
+              "CardDefId": "Elektra"
+            },
+            {
+              "CardDefId": "KingEitri"
+            },
+            {
+              "CardDefId": "NicholasScratch"
+            },
+            {
+              "CardDefId": "Yondu"
+            },
+            {
+              "CardDefId": "Zero"
+            },
+            {
+              "CardDefId": "CaptainBritain"
+            },
+            {
+              "CardDefId": "Dagger"
+            },
+            {
+              "CardDefId": "Dazzler"
+            },
+            {
+              "CardDefId": "Lockheed"
+            },
+            {
+              "CardDefId": "MisterSinister"
+            },
+            {
+              "CardDefId": "ShadowKing"
+            },
+            {
+              "CardDefId": "SwordMaster"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "AnalyticState.json": {
+    "SnapId": "local#123"
+  },
+  "GameState.json": {
+    "OpponentName": "bot-123",
+    "EventDeck": {
+      "Cards": [
+        {
+          "CardDefId": "Elektra"
+        },
+        {
+          "CardDefId": "KingEitri"
+        },
+        {
+          "CardDefId": "NicholasScratch"
+        },
+        {
+          "CardDefId": "Yondu"
+        },
+        {
+          "CardDefId": "Zero"
+        },
+        {
+          "CardDefId": "CaptainBritain"
+        },
+        {
+          "CardDefId": "Dagger"
+        },
+        {
+          "CardDefId": "Dazzler"
+        },
+        {
+          "CardDefId": "Lockheed"
+        },
+        {
+          "CardDefId": "MisterSinister"
+        },
+        {
+          "CardDefId": "ShadowKing"
+        },
+        {
+          "CardDefId": "SwordMaster"
+        }
+      ]
+    },
+    "DrawnCards": [
+      {
+        "CardDefId": "Elektra"
+      },
+      {
+        "CardDefId": "KingEitri"
+      },
+      {
+        "CardDefId": "NicholasScratch"
+      }
+    ],
+    "DiscardedCards": [
+      {
+        "CardDefId": "KingEitri"
+      }
+    ],
+    "OpponentRevealed": [
+      "Yondu"
+    ],
+    "GameResult": {
+      "Mode": "ranked",
+      "Won": true,
+      "CubesDelta": 4,
+      "PlayedAt": "2026-12-29T12:00:00.000Z",
+      "TurnsPlayed": 6
+    }
+  }
+}

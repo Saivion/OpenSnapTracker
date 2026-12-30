@@ -1,0 +1,20 @@
+{
+  "productName": "OpenSnapTracker Desktop",
+  "identifier": "com.opensnaptracker.desktop",
+  "version": "0.1.0",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      { "title": "OpenSnapTracker Desktop", "width": 1050, "height": 760, "minWidth": 340, "minHeight": 400 }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost https://api.opensnaptracker.com; style-src 'self' 'unsafe-inline'; object-src 'none'; frame-src 'none'"
+    }
+  },
+  "bundle": { "active": true, "targets": "all", "icon": ["icons/icon.ico", "icons/icon.icns"] }
+}

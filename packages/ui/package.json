@@ -1,0 +1,43 @@
+{
+  "name": "@opensnaptracker/ui",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saivion/opensnaptracker.git",
+    "directory": "packages/ui"
+  },
+  "homepage": "https://docs.opensnaptracker.com",
+  "description": "OpenSnapTracker ui for Marvel Snap. Unofficial fan project. No affiliation with Second Dinner, Nuverse or Marvel.",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "@opensnaptracker/cards": "workspace:^",
+    "@opensnaptracker/deckcode": "workspace:^"
+  },
+  "peerDependencies": {
+    "react": "^19"
+  },
+  "devDependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "locationDefId": "Weirdworld",
+    "slug": "weirdworld",
+    "name": "Weirdworld",
+    "description": "Take two draws from the opposing deck.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-08-20"
+  },
+  {
+    "locationDefId": "Sandbar",
+    "slug": "sandbar",
+    "name": "Sandbar",
+    "description": "Cards from outside your starting deck cost one more, up to six.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-08-20"
+  }
+]

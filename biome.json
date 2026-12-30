@@ -1,0 +1,5 @@
+{
+  "files": { "includes": ["**", "!!**/dist", "!!**/gen", "!!**/target", "!!**/node_modules"] },
+  "formatter": { "indentStyle": "space", "lineWidth": 110 },
+  "linter": { "rules": { "preset": "recommended", "style": { "noDescendingSpecificity": "off" } } }
+}

@@ -1,0 +1,47 @@
+name: Public checks
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check DCO and changeset
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          for commit in $(git rev-list --no-merges "$BASE..$HEAD"); do
+            git show -s --format=%B "$commit" | git interpret-trailers --parse | grep -iFx "Signed-off-by: $(git show -s --format='%an <%ae>' "$commit")"
+          done
+          git diff --name-only "$BASE...$HEAD" > "$RUNNER_TEMP/paths"
+          if grep -q '^packages/' "$RUNNER_TEMP/paths"; then
+            git diff --name-only --diff-filter=AM "$BASE...$HEAD" | grep -E '^\.changeset/[^/]+\.md$' || {
+              test "${{ github.event.pull_request.user.login }}" = 'github-actions[bot]' && grep -q '^packages/.*/CHANGELOG.md$' "$RUNNER_TEMP/paths"
+            }
+          fi
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - uses: pnpm/action-setup@v4
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint && pnpm build && pnpm typecheck && pnpm coverage && pnpm pack:all
+      - run: pnpm exec playwright install --with-deps chromium --only-shell
+      - run: pnpm exec playwright test
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - uses: pnpm/action-setup@v4
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm icons
+      - run: cargo check --locked --manifest-path apps/desktop/src-tauri/Cargo.toml

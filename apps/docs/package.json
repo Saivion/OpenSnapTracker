@@ -1,0 +1,21 @@
+{
+  "name": "docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite --port 5173 --strictPort",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opensnaptracker/cards": "workspace:^",
+    "@opensnaptracker/deckcode": "workspace:^",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@opensnaptracker/ui": "workspace:^",
+    "@opensnaptracker/meta-math": "workspace:^"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  }
+}
