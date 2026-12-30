@@ -11,12 +11,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2024-01-18",
-    "changeHistory": [
-      {
-        "patchId": "2024-01-18",
-        "change": "Power 1 to 2"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2024-01-18", "change": "Power 1 to 2" }],
     "artist": null,
     "colorist": null
   },
@@ -32,12 +27,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Power 3 to 2"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 3 to 2" }],
     "artist": null,
     "colorist": null
   },
@@ -53,12 +43,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-03",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-03",
-        "change": "Power 3 to 2"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-03", "change": "Power 3 to 2" }],
     "artist": null,
     "colorist": null
   },
@@ -74,12 +59,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Power 2 to 3"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 2 to 3" }],
     "artist": null,
     "colorist": null
   },
@@ -95,12 +75,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-03",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-03",
-        "change": "Power 3 to 4"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-03", "change": "Power 3 to 4" }],
     "artist": null,
     "colorist": null
   },
@@ -116,12 +91,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-11-12",
-    "changeHistory": [
-      {
-        "patchId": "2026-11-12",
-        "change": "Power 2 to 3"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-11-12", "change": "Power 2 to 3" }],
     "artist": null,
     "colorist": null
   },
@@ -130,18 +100,16 @@
     "slug": "dagger",
     "name": "Dagger",
     "cost": 2,
-    "power": 0,
-    "abilityText": "After moving, gain 3 Power per enemy at the destination.",
+    "power": 2,
+    "abilityText": "Each move gives Dagger 2 Power per enemy at the destination.",
     "abilities": ["Move"],
     "series": 3,
     "status": "released",
     "releasedAt": null,
-    "lastChangedPatch": "2024-01-18",
+    "lastChangedPatch": "2025-01-30",
     "changeHistory": [
-      {
-        "patchId": "2024-01-18",
-        "change": "Movement bonus 2 to 3"
-      }
+      { "patchId": "2024-01-18", "change": "Movement bonus 2 to 3" },
+      { "patchId": "2025-01-30", "change": "Power 0 to 2. Movement bonus per enemy reduced from 3 to 2." }
     ],
     "artist": null,
     "colorist": null
@@ -158,12 +126,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2024-01-18",
-    "changeHistory": [
-      {
-        "patchId": "2024-01-18",
-        "change": "Cost 3 to 2"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2024-01-18", "change": "Cost 3 to 2" }],
     "artist": null,
     "colorist": null
   },
@@ -179,17 +142,12 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-03",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-03",
-        "change": "Power 2 to 3"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-03", "change": "Power 2 to 3" }],
     "artist": null,
     "colorist": null
   },
   {
-    "cardDefId": "MisterSinister",
+    "cardDefId": "MrSinister",
     "slug": "mister-sinister",
     "name": "Mister Sinister",
     "cost": 2,
@@ -200,12 +158,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-11-12",
-    "changeHistory": [
-      {
-        "patchId": "2026-11-12",
-        "change": "Power 2 to 3"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-11-12", "change": "Power 2 to 3" }],
     "artist": null,
     "colorist": null
   },
@@ -213,19 +166,17 @@
     "cardDefId": "ShadowKing",
     "slug": "shadow-king",
     "name": "Shadow King",
-    "cost": 2,
-    "power": 2,
-    "abilityText": "Restore the original Power of all cards here.",
+    "cost": 3,
+    "power": 4,
+    "abilityText": "Restore all cards in this lane to their original Power.",
     "abilities": ["On Reveal"],
     "series": 3,
     "status": "released",
     "releasedAt": null,
-    "lastChangedPatch": "2024-08-20",
+    "lastChangedPatch": "2025-10-16",
     "changeHistory": [
-      {
-        "patchId": "2024-08-20",
-        "change": "Clarified wording"
-      }
+      { "patchId": "2024-08-20", "change": "Clarified wording" },
+      { "patchId": "2025-10-16", "change": "Cost 2 to 3 and Power 2 to 4." }
     ],
     "artist": null,
     "colorist": null
@@ -243,10 +194,7 @@
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
     "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Changed discard target and moved from 3/7 to 2/5"
-      }
+      { "patchId": "2026-12-17", "change": "Changed discard target and moved from 3/7 to 2/5" }
     ],
     "artist": null,
     "colorist": null
@@ -263,12 +211,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Power 2 to 3"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 2 to 3" }],
     "artist": null,
     "colorist": null
   },
@@ -284,12 +227,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2024-08-20",
-    "changeHistory": [
-      {
-        "patchId": "2024-08-20",
-        "change": "Clarified cost check"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2024-08-20", "change": "Clarified cost check" }],
     "artist": null,
     "colorist": null
   },
@@ -298,18 +236,16 @@
     "slug": "captain-america",
     "name": "Captain America",
     "cost": 3,
-    "power": 2,
+    "power": 3,
     "abilityText": "Your other Ongoing cards here gain 2 Power.",
     "abilities": ["Ongoing"],
     "series": 1,
     "status": "released",
     "releasedAt": null,
-    "lastChangedPatch": "2024-05-23",
+    "lastChangedPatch": "2024-06-13",
     "changeHistory": [
-      {
-        "patchId": "2024-05-23",
-        "change": "Reworked bonus and reduced base Power"
-      }
+      { "patchId": "2024-05-23", "change": "Reworked bonus and reduced base Power" },
+      { "patchId": "2024-06-13", "change": "Power 2 to 3" }
     ],
     "artist": null,
     "colorist": null
@@ -326,12 +262,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-10-29",
-    "changeHistory": [
-      {
-        "patchId": "2026-10-29",
-        "change": "Changed from 4/7 to 3/5"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-10-29", "change": "Changed from 4/7 to 3/5" }],
     "artist": null,
     "colorist": null
   },
@@ -339,18 +270,19 @@
     "cardDefId": "LukeCage",
     "slug": "luke-cage",
     "name": "Luke Cage",
-    "cost": 3,
-    "power": 3,
-    "abilityText": "Protect your cards against Power reduction.",
+    "cost": 2,
+    "power": 2,
+    "abilityText": "Prevent your front-row cards from losing Power.",
     "abilities": ["Ongoing"],
     "series": 3,
     "status": "released",
     "releasedAt": null,
-    "lastChangedPatch": "2024-05-23",
+    "lastChangedPatch": "2026-07-16",
     "changeHistory": [
+      { "patchId": "2024-05-23", "change": "Power 4 to 3" },
       {
-        "patchId": "2024-05-23",
-        "change": "Power 4 to 3"
+        "patchId": "2026-07-16",
+        "change": "Cost 3 to 2. Power protection now applies only to the front row."
       }
     ],
     "artist": null,
@@ -368,12 +300,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2024-08-20",
-    "changeHistory": [
-      {
-        "patchId": "2024-08-20",
-        "change": "Clarified wording"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2024-08-20", "change": "Clarified wording" }],
     "artist": null,
     "colorist": null
   },
@@ -389,12 +316,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Power 3 to 4"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 3 to 4" }],
     "artist": null,
     "colorist": null
   },
@@ -410,12 +332,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-11-12",
-    "changeHistory": [
-      {
-        "patchId": "2026-11-12",
-        "change": "Power 4 to 5"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-11-12", "change": "Power 4 to 5" }],
     "artist": null,
     "colorist": null
   },
@@ -431,12 +348,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Power 5 to 6"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 5 to 6" }],
     "artist": null,
     "colorist": null
   },
@@ -452,12 +364,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Power 7 to 6"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 7 to 6" }],
     "artist": null,
     "colorist": null
   },
@@ -473,12 +380,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-10-29",
-    "changeHistory": [
-      {
-        "patchId": "2026-10-29",
-        "change": "Power 2 to 3"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-10-29", "change": "Power 2 to 3" }],
     "artist": null,
     "colorist": null
   },
@@ -494,12 +396,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Solo bonus 5 to 6"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Solo bonus 5 to 6" }],
     "artist": null,
     "colorist": null
   },
@@ -515,12 +412,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-03",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-03",
-        "change": "Power 4 to 5"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-03", "change": "Power 4 to 5" }],
     "artist": null,
     "colorist": null
   },
@@ -536,12 +428,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Power 6 to 5"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 6 to 5" }],
     "artist": null,
     "colorist": null
   },
@@ -557,12 +444,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-03",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-03",
-        "change": "Power 3 to 4"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-03", "change": "Power 3 to 4" }],
     "artist": null,
     "colorist": null
   },
@@ -578,12 +460,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Power 4 to 5"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 4 to 5" }],
     "artist": null,
     "colorist": null
   },
@@ -599,12 +476,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Power 18 to 20"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 18 to 20" }],
     "artist": null,
     "colorist": null
   },
@@ -620,12 +492,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-17",
-        "change": "Added a discount"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Added a discount" }],
     "artist": null,
     "colorist": null
   },
@@ -641,12 +508,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-11-12",
-    "changeHistory": [
-      {
-        "patchId": "2026-11-12",
-        "change": "Power 8 to 9"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-11-12", "change": "Power 8 to 9" }],
     "artist": null,
     "colorist": null
   },
@@ -662,12 +524,7 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-03",
-    "changeHistory": [
-      {
-        "patchId": "2026-12-03",
-        "change": "Power 11 to 10"
-      }
-    ],
+    "changeHistory": [{ "patchId": "2026-12-03", "change": "Power 11 to 10" }],
     "artist": null,
     "colorist": null
   },
@@ -676,18 +533,16 @@
     "slug": "spectrum",
     "name": "Spectrum",
     "cost": 6,
-    "power": 6,
+    "power": 7,
     "abilityText": "Boost your Ongoing cards by 2 Power.",
     "abilities": ["On Reveal"],
     "series": null,
     "status": "released",
     "releasedAt": null,
-    "lastChangedPatch": "2024-05-23",
+    "lastChangedPatch": "2025-01-30",
     "changeHistory": [
-      {
-        "patchId": "2024-05-23",
-        "change": "Power 7 to 6"
-      }
+      { "patchId": "2024-05-23", "change": "Power 7 to 6" },
+      { "patchId": "2025-01-30", "change": "Power 6 to 7" }
     ],
     "artist": null,
     "colorist": null
@@ -704,12 +559,1220 @@
     "status": "released",
     "releasedAt": null,
     "lastChangedPatch": "2026-12-17",
+    "changeHistory": [{ "patchId": "2026-12-17", "change": "Power 20 to 22" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Quinjet",
+    "slug": "quinjet",
+    "name": "Quinjet",
+    "cost": 1,
+    "power": 1,
+    "abilityText": "Created cards cost you one less, down to 1 Energy.",
+    "abilities": ["Ongoing"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [
+      { "patchId": "2025-03-04", "change": "Discount now applies to created cards." },
+      { "patchId": "2025-12-18", "change": "Power 2 to 1" }
+    ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "MistyKnight",
+    "slug": "misty-knight",
+    "name": "Misty Knight",
+    "cost": 1,
+    "power": 3,
+    "abilityText": "No base ability.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Shocker",
+    "slug": "shocker",
+    "name": "Shocker",
+    "cost": 2,
+    "power": 4,
+    "abilityText": "No base ability.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Cyclops",
+    "slug": "cyclops",
+    "name": "Cyclops",
+    "cost": 3,
+    "power": 5,
+    "abilityText": "No base ability.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 4 to 5" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Hulk",
+    "slug": "hulk",
+    "name": "Hulk",
+    "cost": 6,
+    "power": 14,
+    "abilityText": "No base ability.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 12 to 14" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Colossus",
+    "slug": "colossus",
+    "name": "Colossus",
+    "cost": 2,
+    "power": 4,
+    "abilityText": "Resists destruction, movement and Power loss.",
+    "abilities": ["Ongoing"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Cable",
+    "slug": "cable",
+    "name": "Cable",
+    "cost": 2,
+    "power": 4,
+    "abilityText": "Take a draw from the opposing deck.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "IronFist",
+    "slug": "iron-fist",
+    "name": "Iron Fist",
+    "cost": 1,
+    "power": 3,
+    "abilityText": "Your next play shifts one lane left after it resolves.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "AirWalker",
+    "slug": "air-walker",
+    "name": "Air Walker",
+    "cost": 3,
+    "power": 4,
+    "abilityText": "If destroyed, a 4-Cost card from your hand or deck takes his place.",
+    "abilities": ["Destroy"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "MasterMold",
+    "slug": "master-mold",
+    "name": "Master Mold",
+    "cost": 2,
+    "power": 3,
+    "abilityText": "Put two Sentinels in the opposing hand.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "JoaquinTorres",
+    "slug": "joaquin-torres-falcon-ii",
+    "name": "Joaquin Torres Falcon II",
+    "cost": 2,
+    "power": 3,
+    "abilityText": "Your 1-Cost cards in this lane trigger their On Reveal effects twice.",
+    "abilities": ["Ongoing"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "WadeWilson",
+    "slug": "wade-wilson",
+    "name": "Wade Wilson",
+    "cost": 2,
+    "power": 2,
+    "abilityText": "A 1-Cost card from your hand or deck replaces him with 2 bonus Power.",
+    "abilities": ["When Destroyed"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [
+      { "patchId": "2025-12-18", "change": "Replacement bonus increased from 1 to 2 Power." }
+    ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Doom2099",
+    "slug": "doctor-doom-2099",
+    "name": "Doctor Doom 2099",
+    "cost": 4,
+    "power": 5,
+    "abilityText": "Playing exactly one card this turn adds a DoomBot 2099 to a random lane.",
+    "abilities": ["End of Turn"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-12-18",
+    "changeHistory": [{ "patchId": "2025-12-18", "change": "Power 4 to 5" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Sparky",
+    "slug": "sparky",
+    "name": "Sparky",
+    "cost": 2,
+    "power": 2,
+    "abilityText": "Give your most recently moved card 2 Power and return it to its prior lane.",
+    "abilities": ["Activate"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-11-20",
+    "changeHistory": [
+      { "patchId": "2025-11-20", "change": "Power 1 to 2. Movement bonus reduced from 3 to 2." }
+    ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Storm",
+    "slug": "storm",
+    "name": "Storm",
+    "cost": 3,
+    "power": 1,
+    "abilityText": "Flood this lane. Players have one more turn to play cards here.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-11-20",
+    "changeHistory": [{ "patchId": "2025-11-20", "change": "Power 2 to 1" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "ZombieGalacti",
+    "slug": "zombie-galacti",
+    "name": "Zombie Galacti",
+    "cost": 7,
+    "power": 5,
+    "abilityText": "Mark six other cards in your deck at the start of the game. On reveal, those cards become copies of this one.",
+    "abilities": ["Game Start", "On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-11-20",
+    "changeHistory": [{ "patchId": "2025-11-20", "change": "Power 4 to 5" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Orka",
+    "slug": "orka",
+    "name": "Orka",
+    "cost": 6,
+    "power": 11,
+    "abilityText": "Gain 7 Power if you have no other cards in this lane.",
+    "abilities": ["Ongoing"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-11-20",
+    "changeHistory": [{ "patchId": "2025-11-20", "change": "Solo bonus increased from 5 to 7 Power." }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Odin",
+    "slug": "odin",
+    "name": "Odin",
+    "cost": 6,
+    "power": 9,
+    "abilityText": "Trigger the On Reveal effects of your other cards in this lane again.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-11-20",
+    "changeHistory": [{ "patchId": "2025-11-20", "change": "Power 8 to 9" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Wave",
+    "slug": "wave",
+    "name": "Wave",
+    "cost": 3,
+    "power": 6,
+    "abilityText": "Cap card costs for both players at 4 through the next turn.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-11-20",
+    "changeHistory": [{ "patchId": "2025-11-20", "change": "Power 5 to 6" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "WhiteQueen",
+    "slug": "white-queen",
+    "name": "White Queen",
+    "cost": 3,
+    "power": 5,
+    "abilityText": "Add a copy of the most expensive card in the opposing hand to your hand.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-11-20",
+    "changeHistory": [{ "patchId": "2025-11-20", "change": "Power 4 to 5" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "BlackCat",
+    "slug": "black-cat",
+    "name": "Black Cat",
+    "cost": 1,
+    "power": 4,
+    "abilityText": "She discards herself if still in hand.",
+    "abilities": ["End of Turn"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-30",
+    "changeHistory": [{ "patchId": "2025-10-30", "change": "Power 5 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Sauron",
+    "slug": "sauron",
+    "name": "Sauron",
+    "cost": 1,
+    "power": 2,
+    "abilityText": "Strip abilities from Ongoing cards in your deck.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-30",
+    "changeHistory": [{ "patchId": "2025-10-30", "change": "Power 3 to 2" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Supergiant",
+    "slug": "supergiant",
+    "name": "Supergiant",
+    "cost": 4,
+    "power": 5,
+    "abilityText": "Delay reveals for all cards played on the following turn until the match ends.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-07-16",
+    "changeHistory": [
+      { "patchId": "2025-10-30", "change": "Power 7 to 6" },
+      { "patchId": "2026-07-16", "change": "Power 6 to 5" }
+    ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Alioth",
+    "slug": "alioth",
+    "name": "Alioth",
+    "cost": 6,
+    "power": 8,
+    "abilityText": "Erase the abilities of opposing characters in this lane that have yet to reveal.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-30",
+    "changeHistory": [{ "patchId": "2025-10-30", "change": "Power 9 to 8" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Mercury",
+    "slug": "mercury",
+    "name": "Mercury",
+    "cost": 3,
+    "power": 4,
+    "abilityText": "You can move her once. Opposing cards in her lane cannot move.",
+    "abilities": ["Move", "Ongoing"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-30",
+    "changeHistory": [{ "patchId": "2025-10-30", "change": "Cost 2 to 3 and Power 2 to 4." }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "X23",
+    "slug": "x-23",
+    "name": "X-23",
+    "cost": 1,
+    "power": 1,
+    "abilityText": "Discarding or destroying her returns her to a random lane and grants 1 extra Energy next turn.",
+    "abilities": ["Discard", "Destroy"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-30",
+    "changeHistory": [{ "patchId": "2025-10-30", "change": "Power 2 to 1" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Leader",
+    "slug": "leader",
+    "name": "Leader",
+    "cost": 6,
+    "power": 5,
+    "abilityText": "Copy the most powerful opposing play of this turn, including ties, onto your side.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-30",
+    "changeHistory": [{ "patchId": "2025-10-30", "change": "Power 4 to 5" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Nakia",
+    "slug": "nakia",
+    "name": "Nakia",
+    "cost": 3,
+    "power": 4,
+    "abilityText": "Boost each card you hold by 1 Power.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-30",
+    "changeHistory": [{ "patchId": "2025-10-30", "change": "Power 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Electro",
+    "slug": "electro",
+    "name": "Electro",
+    "cost": 3,
+    "power": 5,
+    "abilityText": "Increase maximum Energy by 1. While his Ongoing effect is active, you may play one card per turn.",
+    "abilities": ["On Reveal", "Ongoing"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-30",
+    "changeHistory": [{ "patchId": "2025-10-30", "change": "Power 4 to 5" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "ZombieScarletWitch",
+    "slug": "zombie-scarlet-witch",
+    "name": "Zombie Scarlet Witch",
+    "cost": 3,
+    "power": 4,
+    "abilityText": "Each subsequent card you play in this lane adds 2 to your Horde.",
+    "abilities": ["Horde"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-16",
+    "changeHistory": [{ "patchId": "2025-10-16", "change": "Power 2 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "ZombieGiantMan",
+    "slug": "zombie-giant-man",
+    "name": "Zombie Giant-Man",
+    "cost": 5,
+    "power": 4,
+    "abilityText": "Increase your Horde by 2, then gain Power equal to its total.",
+    "abilities": ["On Reveal", "Horde"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-16",
+    "changeHistory": [{ "patchId": "2025-10-16", "change": "Power 3 to 4 and Horde gain 1 to 2." }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "InvisibleWomanFirstSteps",
+    "slug": "invisible-woman-first-steps",
+    "name": "Invisible Woman First Steps",
+    "cost": 3,
+    "power": 3,
+    "abilityText": "Double your End of Turn triggers for the current turn.",
+    "abilities": ["Activate"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-16",
+    "changeHistory": [{ "patchId": "2025-10-16", "change": "Power 5 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "MobiusMMobius",
+    "slug": "mobius-m-mobius",
+    "name": "Mobius M. Mobius",
+    "cost": 3,
+    "power": 3,
+    "abilityText": "Prevent increases to your card costs and discounts to opposing cards.",
+    "abilities": ["Ongoing"],
+    "series": 3,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-16",
+    "changeHistory": [
+      { "patchId": "2025-03-04", "change": "Moved to Series 3." },
+      { "patchId": "2025-10-16", "change": "Power 4 to 3" }
+    ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Rogue",
+    "slug": "rogue",
+    "name": "Rogue",
+    "cost": 3,
+    "power": 3,
+    "abilityText": "Take the ability text of an opposing Ongoing card in this lane.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-16",
+    "changeHistory": [{ "patchId": "2025-10-16", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Firelord",
+    "slug": "firelord",
+    "name": "Firelord",
+    "cost": 4,
+    "power": 7,
+    "abilityText": "Bring a discarded or destroyed 3-Cost ally back in this lane.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-16",
+    "changeHistory": [{ "patchId": "2025-10-16", "change": "Power 6 to 7" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Warlock",
+    "slug": "warlock",
+    "name": "Warlock",
+    "cost": 3,
+    "power": 4,
+    "abilityText": "Apply a one-point discount to a card you hold for each Energy left unspent.",
+    "abilities": ["Activate"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-10-16",
+    "changeHistory": [{ "patchId": "2025-10-16", "change": "Power 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "ShangChi",
+    "slug": "shang-chi",
+    "name": "Shang-Chi",
+    "cost": 4,
+    "power": 3,
+    "abilityText": "Destroy one opposing card with at least 10 Power in this lane.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-09-25",
+    "changeHistory": [{ "patchId": "2025-09-25", "change": "Targets one qualifying card instead of all." }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "ColleenWing",
+    "slug": "colleen-wing",
+    "name": "Colleen Wing",
+    "cost": 2,
+    "power": 5,
+    "abilityText": "Discard the cheapest card you hold.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-15",
+    "changeHistory": [
+      { "patchId": "2025-09-25", "change": "Power 4 to 3" },
+      { "patchId": "2026-10-15", "change": "Power 4 to 5" }
+    ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "AgathaHarkness",
+    "slug": "agatha-harkness",
+    "name": "Agatha Harkness",
+    "cost": 6,
+    "power": 12,
+    "abilityText": "Draw Agatha as the game starts. She takes over your plays on even turns.",
+    "abilities": ["Game Start"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-09-25",
+    "changeHistory": [{ "patchId": "2025-09-25", "change": "Power 14 to 12" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Viv",
+    "slug": "viv-vision",
+    "name": "Viv Vision",
+    "cost": 3,
+    "power": 3,
+    "abilityText": "At the start of a turn, boost your hand by 1 Power per card if ahead in this lane. Otherwise, move away.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-09-25",
+    "changeHistory": [{ "patchId": "2025-09-25", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Dormammu",
+    "slug": "dormammu",
+    "name": "Dormammu",
+    "cost": 7,
+    "power": 12,
+    "abilityText": "Put the first Summoning Ritual step in your opening hand.",
+    "abilities": ["Game Start"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-09-25",
+    "changeHistory": [{ "patchId": "2025-09-25", "change": "Power 10 to 12" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "AwesomeAndy",
+    "slug": "awesome-andy",
+    "name": "Awesome Andy",
+    "cost": 2,
+    "power": 2,
+    "abilityText": "Boost one ally in each other lane by 2 Power.",
+    "abilities": ["Activate"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-09-25",
+    "changeHistory": [{ "patchId": "2025-09-25", "change": "Power 1 to 2" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Lockjaw",
+    "slug": "lockjaw",
+    "name": "Lockjaw",
+    "cost": 2,
+    "power": 3,
+    "abilityText": "After your next play, exchange that card for one in your deck.",
+    "abilities": ["Activate"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-09-25",
+    "changeHistory": [{ "patchId": "2025-09-25", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Mystique",
+    "slug": "mystique",
+    "name": "Mystique",
+    "cost": 3,
+    "power": 1,
+    "abilityText": "Copy the text of your previous play if it has an Ongoing ability and can be copied.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-09-25",
+    "changeHistory": [{ "patchId": "2025-09-25", "change": "Power 0 to 1" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Gorgon",
+    "slug": "gorgon",
+    "name": "Gorgon",
+    "cost": 2,
+    "power": 3,
+    "abilityText": "Increase the opposing player’s created card costs by one, up to 6.",
+    "abilities": ["Ongoing"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-03-04",
+    "changeHistory": [{ "patchId": "2025-03-04", "change": "Cost increase now applies to created cards." }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Mockingbird",
+    "slug": "mockingbird",
+    "name": "Mockingbird",
+    "cost": 6,
+    "power": 9,
+    "abilityText": "Each created ally in play reduces her cost by 1.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2025-03-04",
+    "changeHistory": [{ "patchId": "2025-03-04", "change": "Discount now counts created allies in play." }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "ThanosFracturedFrontier",
+    "slug": "thanos-fractured-frontier",
+    "name": "Thanos Fractured Frontier",
+    "cost": 5,
+    "power": 7,
+    "abilityText": "From the start, each Quickdraw loads an Infinity Shot for Thanos. Revealing him fires every shot stored.",
+    "abilities": ["Game Start", "Quickdraw", "On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-15",
+    "changeHistory": [
+      { "patchId": "2026-10-01", "change": "Starts without a loaded Infinity Shot." },
+      { "patchId": "2026-10-15", "change": "Power 8 to 7" }
+    ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "AntiPolarMagneto",
+    "slug": "anti-polar-magneto",
+    "name": "Anti-Polar Magneto",
+    "cost": 6,
+    "power": 8,
+    "abilityText": "Put a card costing 3 or 4 from your hand into each of the other lanes.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-15",
+    "changeHistory": [{ "patchId": "2026-10-15", "change": "Power 9 to 8" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "CalibanHorseman",
+    "slug": "caliban-horseman-of-pestilence",
+    "name": "Caliban Horseman of Pestilence",
+    "cost": 3,
+    "power": 4,
+    "abilityText": "Field three cards costing at least 4 to reduce the most expensive enemy’s Power by 6.",
+    "abilities": ["Objective"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-15",
+    "changeHistory": [{ "patchId": "2026-10-15", "change": "Power penalty reduced from 7 to 6" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "KarenPage",
+    "slug": "karen-page",
+    "name": "Karen Page",
+    "cost": 4,
+    "power": 5,
+    "abilityText": "Boost a friendly 1-Cost, a 2-Cost and a 3-Cost character by 2 Power apiece.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-15",
+    "changeHistory": [{ "patchId": "2026-10-15", "change": "Power 6 to 5" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Apocalypse",
+    "slug": "apocalypse",
+    "name": "Apocalypse",
+    "cost": 6,
+    "power": 10,
+    "abilityText": "Discarding Apocalypse returns him to your hand with 4 extra Power.",
+    "abilities": ["When Discarded"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-15",
+    "changeHistory": [{ "patchId": "2026-10-15", "change": "Power 9 to 10" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Swarm",
+    "slug": "swarm",
+    "name": "Swarm",
+    "cost": 1,
+    "power": 3,
+    "abilityText": "Discard Swarm to receive two free copies in hand.",
+    "abilities": ["When Discarded"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-15",
+    "changeHistory": [{ "patchId": "2026-10-15", "change": "Cost 2 to 1" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "ZombieVenom",
+    "slug": "zombie-venom",
+    "name": "Zombie Venom",
+    "cost": 3,
+    "power": 3,
+    "abilityText": "Destroy your first other card in this lane on reveal. Each other ally destroyed adds 3 to the Horde.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-15",
+    "changeHistory": [{ "patchId": "2026-10-15", "change": "Horde gain 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Domino",
+    "slug": "domino",
+    "name": "Domino",
+    "cost": 2,
+    "power": 3,
+    "abilityText": "Your second turn draw is reserved for Domino.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-01",
+    "changeHistory": [{ "patchId": "2026-10-01", "change": "Power 4 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Blink",
+    "slug": "blink",
+    "name": "Blink",
+    "cost": 5,
+    "power": 8,
+    "abilityText": "Exchange your last play for a card in your deck of equal or higher cost.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-10-01",
+    "changeHistory": [
+      { "patchId": "2026-09-10", "change": "Power 8 to 7" },
+      { "patchId": "2026-10-01", "change": "Power 7 to 8. Equal-cost swaps now qualify." }
+    ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Venus",
+    "slug": "venus",
+    "name": "Venus",
+    "cost": 3,
+    "power": 2,
+    "abilityText": "Allies Empowered while on the board receive 1 more Power.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-09-10",
+    "changeHistory": [{ "patchId": "2026-09-10", "change": "Power 3 to 2" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Isca",
+    "slug": "isca-the-unbeaten",
+    "name": "Isca the Unbeaten",
+    "cost": 4,
+    "power": 2,
+    "abilityText": "Double her Power at turn end if the opponent leads in this lane.",
+    "abilities": ["End of Turn"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-09-10",
+    "changeHistory": [{ "patchId": "2026-09-10", "change": "Power 3 to 2" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Vulture",
+    "slug": "vulture",
+    "name": "Vulture",
+    "cost": 1,
+    "power": 3,
+    "abilityText": "Each move adds 4 Power.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-09-10",
+    "changeHistory": [{ "patchId": "2026-09-10", "change": "Movement bonus 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "TheCollector",
+    "slug": "the-collector",
+    "name": "The Collector",
+    "cost": 2,
+    "power": 3,
+    "abilityText": "Gain 1 Power whenever your hand receives a card from outside your deck.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-09-10",
+    "changeHistory": [{ "patchId": "2026-09-10", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "StrongGuy",
+    "slug": "strong-guy",
+    "name": "Strong Guy",
+    "cost": 3,
+    "power": 4,
+    "abilityText": "Gain 6 Power while holding at most one card.",
+    "abilities": ["Ongoing"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-08-27",
+    "changeHistory": [{ "patchId": "2026-08-27", "change": "Power 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "DeathFracturedFrontier",
+    "slug": "death-fractured-frontier",
+    "name": "Death Fractured Frontier",
+    "cost": 5,
+    "power": 9,
+    "abilityText": "Bring back your destroyed characters in randomly chosen lanes.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-08-27",
+    "changeHistory": [{ "patchId": "2026-08-27", "change": "Power 8 to 9" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "WilsonFisk",
+    "slug": "wilson-fisk",
+    "name": "Wilson Fisk",
+    "cost": 5,
+    "power": 8,
+    "abilityText": "Pay 3 if the strongest card on the board belongs to you.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-08-13",
+    "changeHistory": [{ "patchId": "2026-08-13", "change": "Power 9 to 8" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "MadThinker",
+    "slug": "mad-thinker",
+    "name": "Mad Thinker",
+    "cost": 1,
+    "power": 3,
+    "abilityText": "A full hand after the opening draw of a turn earns him 2 Power.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-08-13",
+    "changeHistory": [{ "patchId": "2026-08-13", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "HydroMan",
+    "slug": "hydro-man",
+    "name": "Hydro-Man",
+    "cost": 5,
+    "power": 10,
+    "abilityText": "Change both decks’ top cards to cost 1.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-08-13",
+    "changeHistory": [{ "patchId": "2026-08-13", "change": "Power 9 to 10" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Drax",
+    "slug": "drax",
+    "name": "Drax",
+    "cost": 4,
+    "power": 6,
+    "abilityText": "Gain 4 Power if an opponent played in this lane this turn.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-08-13",
+    "changeHistory": [{ "patchId": "2026-08-13", "change": "Power 5 to 6" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Groot",
+    "slug": "groot",
+    "name": "Groot",
+    "cost": 3,
+    "power": 5,
+    "abilityText": "An opposing play in the same lane this turn grants 4 bonus Power.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-08-13",
+    "changeHistory": [{ "patchId": "2026-08-13", "change": "Power 4 to 5" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Hawkeye",
+    "slug": "hawkeye",
+    "name": "Hawkeye",
+    "cost": 1,
+    "power": 1,
+    "abilityText": "Play here again on the following turn to grant Hawkeye 4 Power.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-08-13",
+    "changeHistory": [{ "patchId": "2026-08-13", "change": "Next-turn bonus 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Firehair",
+    "slug": "firehair",
+    "name": "Firehair",
+    "cost": 2,
+    "power": 4,
+    "abilityText": "Repeat the On Reveal effect of any friendly card when it is destroyed.",
+    "abilities": [],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-08-13",
+    "changeHistory": [{ "patchId": "2026-08-13", "change": "Power 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "MotherAskani",
+    "slug": "mother-askani",
+    "name": "Mother Askani",
+    "cost": 4,
+    "power": 4,
+    "abilityText": "Duplicate the leftmost card in hand. Only the duplicate gains 2 Power and costs 1 less.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-07-16",
+    "changeHistory": [
+      { "patchId": "2026-07-16", "change": "Power 3 to 4. The original card no longer gets the bonus." }
+    ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "SpiderMan2099",
+    "slug": "spider-man-2099",
+    "name": "Spider-Man 2099",
+    "cost": 4,
+    "power": 5,
+    "abilityText": "Move once by choice. Each move reduces one enemy at the destination by 3 Power.",
+    "abilities": ["Moveable"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-07-16",
     "changeHistory": [
       {
-        "patchId": "2026-12-17",
-        "change": "Power 20 to 22"
+        "patchId": "2026-07-16",
+        "change": "Cost 5 to 4 and Power 9 to 5. Movement now weakens an opponent instead of destroying it."
       }
     ],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "AuntMay",
+    "slug": "aunt-may",
+    "name": "Aunt May",
+    "cost": 2,
+    "power": 4,
+    "abilityText": "Using a Moveable ability this turn gives a Moveable card in hand 2 extra Power and a 1 Energy discount.",
+    "abilities": ["End of Turn"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-07-16",
+    "changeHistory": [{ "patchId": "2026-07-16", "change": "Power 3 to 4" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Agent13",
+    "slug": "agent-13",
+    "name": "Agent 13",
+    "cost": 1,
+    "power": 3,
+    "abilityText": "Put one random card into your hand.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-07-16",
+    "changeHistory": [{ "patchId": "2026-07-16", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "LadyBullseye",
+    "slug": "lady-bullseye",
+    "name": "Lady Bullseye",
+    "cost": 2,
+    "power": 3,
+    "abilityText": "Reduce one enemy’s Power by 2. Each unused Energy extends the reduction to another enemy.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-07-16",
+    "changeHistory": [{ "patchId": "2026-07-16", "change": "Power 2 to 3" }],
+    "artist": null,
+    "colorist": null
+  },
+  {
+    "cardDefId": "Triton",
+    "slug": "triton",
+    "name": "Triton",
+    "cost": 3,
+    "power": 6,
+    "abilityText": "Each side’s final character play from the previous turn gains 3 Power.",
+    "abilities": ["On Reveal"],
+    "series": null,
+    "status": "released",
+    "releasedAt": null,
+    "lastChangedPatch": "2026-07-16",
+    "changeHistory": [{ "patchId": "2026-07-16", "change": "Power 4 to 6" }],
     "artist": null,
     "colorist": null
   }

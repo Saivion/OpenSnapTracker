@@ -31,7 +31,7 @@ jobs:
         with: {node-version: 24}
       - uses: pnpm/action-setup@v4
       - run: pnpm install --frozen-lockfile
-      - run: pnpm lint && pnpm build && pnpm typecheck && pnpm coverage && pnpm pack:all
+      - run: pnpm lint && pnpm build && node scripts/catalog.mjs && pnpm test:catalog && pnpm typecheck && pnpm coverage && pnpm pack:all
       - run: pnpm exec playwright install --with-deps chromium --only-shell
       - run: pnpm exec playwright test
   windows:

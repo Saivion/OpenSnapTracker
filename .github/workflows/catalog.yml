@@ -1,0 +1,81 @@
+name: Official catalog updates
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: official-catalog-review
+jobs:
+  monitor:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      checklist: ${{ steps.check.outputs.checklist }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - id: check
+        run: |
+          set -euo pipefail
+          node scripts/check-updates.mjs --output .catalog/official.md
+          if [[ -s .catalog/official.md ]]; then
+            cat .catalog/official.md >> "$GITHUB_STEP_SUMMARY"
+            echo "checklist=$(base64 -w0 .catalog/official.md)" >> "$GITHUB_OUTPUT"
+          fi
+
+  review:
+    needs: monitor
+    if: needs.monitor.outputs.checklist != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create or update the review checklist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHECKLIST: ${{ needs.monitor.outputs.checklist }}
+        run: |
+          set -euo pipefail
+          branch=automation/catalog-review
+          file=CATALOG_REVIEW.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          # Append only to a bot-only branch. Never execute its code or force-push.
+          if git show-ref --verify --quiet "refs/remotes/origin/$branch"; then
+            tip=$(git rev-parse "origin/$branch")
+            if ! git merge-base --is-ancestor "$tip" HEAD; then
+              gh api "repos/$GITHUB_REPOSITORY/compare/$GITHUB_SHA...$tip" |
+                jq -e '.ahead_by == (.commits | length) and
+                  all(.commits[]; .committer.login == "github-actions[bot]") and
+                  (.files | length) == 1 and .files[0].filename == "CATALOG_REVIEW.md" and
+                  (.files[0].status == "added" or .files[0].status == "modified")' >/dev/null
+              git switch --detach "$tip"
+            fi
+          fi
+          test ! -L "$file"
+          printf '%s' "$CHECKLIST" | base64 --decode > "$file"
+          git add -- "$file"
+          if ! git diff --cached --quiet; then
+            git commit -s -m "Review official catalog updates" -- "$file"
+            git push origin "HEAD:refs/heads/$branch"
+          elif [[ "$GITHUB_SHA" == "$(git rev-parse HEAD)" ]]; then
+            exit 0
+          fi
+
+          number=$(gh pr list --state open --base main --head "$branch" --json number --jq '.[0].number // empty')
+          if [[ -z "$number" ]]; then
+            gh pr create --base main --head "$branch" --draft \
+              --title "Review official catalog updates" \
+              --body "Verify each linked announcement. Submit reviewed summaries, source links, hashes, tests and a changeset on a separate branch. Close this draft once the updates land on main. Leave this branch to the monitor."
+          fi

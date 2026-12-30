@@ -13,7 +13,11 @@
     "desktop": "pnpm icons && pnpm --filter desktop tauri dev",
     "docs": "pnpm --filter docs dev",
     "pack:all": "node scripts/pack.mjs",
-    "icons": "pnpm --filter desktop tauri icon ../docs/public/mark.svg"
+    "icons": "pnpm --filter desktop tauri icon ../docs/public/mark.svg",
+    "catalog:check": "pnpm --filter @opensnaptracker/cards build && node scripts/catalog.mjs",
+    "catalog:apply": "pnpm --filter @opensnaptracker/cards build && node scripts/catalog.mjs",
+    "catalog:monitor": "node scripts/check-updates.mjs",
+    "test:catalog": "node --test scripts/*.test.mjs"
   },
   "devDependencies": {
     "@changesets/cli": "3.2.0",

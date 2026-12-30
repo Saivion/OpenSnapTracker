@@ -1,10 +1,29 @@
-import { cards as catalog, compactSchema, deckSchema } from "@opensnaptracker/cards";
+import {
+  aliases,
+  canonicalCardId,
+  cards as catalog,
+  compactSchema,
+  deckSchema,
+} from "@opensnaptracker/cards";
 
 const known = new Map(catalog.map((c) => [c.cardDefId, c]));
 function abbreviation(id: string) {
   return id.slice(0, 1) + id.slice(1).replace(/[aeiou]/gi, "") + id.length.toString(16).toUpperCase();
 }
-const aliases = new Map(catalog.map((c) => [abbreviation(c.cardDefId), c.cardDefId]));
+const compactIds = new Map<string, string>();
+for (const id of [...known.keys(), ...Object.keys(aliases)]) {
+  const key = abbreviation(id);
+  const target = canonicalCardId(id);
+  // An ambiguous abbreviation must remain opaque rather than identifying the wrong card.
+  const existing = compactIds.get(key);
+  compactIds.set(key, existing && existing !== target ? key : target);
+}
+function compactId(id: string) {
+  if (!known.has(id)) return id;
+  const key = abbreviation(id);
+  if (compactIds.get(key) !== id) throw new Error("Ambiguous compact card ID. Export as JSON.");
+  return key;
+}
 export type Format = "json" | "compact";
 function result(cards: string[], format: Format) {
   const unknownCardDefIds = cards.filter((id) => !known.has(id));
@@ -31,7 +50,7 @@ export function decodeDeck(input: string) {
         }
         const parts = compactSchema.parse(text.split(","));
         return result(
-          parts.map((id) => aliases.get(id) ?? id),
+          parts.map((id) => compactIds.get(id) ?? id),
           "compact",
         );
       } catch {
@@ -42,18 +61,17 @@ export function decodeDeck(input: string) {
 }
 export function encodeDeck(ids: string[], format: Format = "json") {
   const value = deckSchema.parse({ Cards: ids.map((CardDefId) => ({ CardDefId })) });
-  if (new Set(ids).size !== 12) throw new Error("Duplicate card");
+  const canonical = value.Cards.map((c) => c.CardDefId);
+  if (new Set(canonical).size !== 12) throw new Error("Duplicate card");
   const text =
-    format === "compact"
-      ? compactSchema.parse(ids.map((id) => (known.has(id) ? abbreviation(id) : id))).join(",")
-      : JSON.stringify(value);
+    format === "compact" ? compactSchema.parse(canonical.map(compactId)).join(",") : JSON.stringify(value);
   return btoa(String.fromCharCode(...new TextEncoder().encode(text)));
 }
 export function clipboard(ids: string[], format: Format = "json") {
   const code = encodeDeck(ids, format);
   return [
     ...ids.map((id) => {
-      const c = known.get(id);
+      const c = known.get(canonicalCardId(id));
       return c ? `# (${c.cost}) ${c.name}` : `# (?) ${id}`;
     }),
     "#",

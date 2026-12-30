@@ -213,8 +213,15 @@ function Page({ section }: { section: string }) {
           </pre>
           <h2>Local tools</h2>
           <p>
-            Use search_cards and get_card for bundled facts. Pass a clipboard block to decode_deck_code or
-            twelve IDs to encode_deck_code.
+            Eleven tools run offline. Use search_cards and get_card for bundled facts. Search location effects
+            with search_locations and retrieve one with get_location. Use list_patches and get_card_history to
+            trace changes to their sources.
+          </p>
+          <p>
+            Use list_series, search_variants and search_artists for catalog metadata. Empty results can mean
+            no verified credits are available. List tools accept offset and limit, with 20 results by default
+            and at most 50 per call. Pass a clipboard block to decode_deck_code or twelve IDs to
+            encode_deck_code.
           </p>
           <h2>Hosted data</h2>
           <p>

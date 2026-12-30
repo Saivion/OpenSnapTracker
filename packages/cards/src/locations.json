@@ -10,13 +10,223 @@
     "lastChangedPatch": "2024-08-20"
   },
   {
-    "locationDefId": "Sandbar",
+    "locationDefId": "TheSandbar",
     "slug": "sandbar",
-    "name": "Sandbar",
-    "description": "Cards from outside your starting deck cost one more, up to six.",
+    "name": "The Sandbar",
+    "description": "Created cards cost one extra Energy, up to 6.",
     "rarity": null,
     "difficulty": null,
     "status": "released",
-    "lastChangedPatch": "2024-08-20"
+    "lastChangedPatch": "2025-03-04"
+  },
+  {
+    "locationDefId": "HotelInferno",
+    "slug": "hotel-inferno",
+    "name": "Hotel Inferno",
+    "description": "Each play here this turn banishes the top card of the opposing deck.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2025-03-04"
+  },
+  {
+    "locationDefId": "Panoptichron",
+    "slug": "panoptichron",
+    "name": "Panoptichron",
+    "description": "Created cards in this lane get a 2-Power bonus.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2025-03-04"
+  },
+  {
+    "locationDefId": "Valhalla",
+    "slug": "valhalla",
+    "name": "Valhalla",
+    "description": "At the end of turn 4, each card at Valhalla triggers its On Reveal ability again.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-11-12"
+  },
+  {
+    "locationDefId": "WakandanThroneRoom",
+    "slug": "throne-room",
+    "name": "Throne Room",
+    "description": "Double the Power of every card tied for the lead at this location, including a lone leader.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-07-30"
+  },
+  {
+    "locationDefId": "Krakoa",
+    "slug": "krakoa",
+    "name": "Krakoa",
+    "description": "Your next play at Krakoa gives the top card of your deck a bonus equal to the played card's Power.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-06-25"
+  },
+  {
+    "locationDefId": "Vormir",
+    "slug": "vormir",
+    "name": "Vormir",
+    "description": "Vormir destroys your next card played at this location.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-06-25"
+  },
+  {
+    "locationDefId": "AuntMays",
+    "slug": "aunt-mays",
+    "name": "Aunt May's",
+    "description": "Your next card played at Aunt May's gains 3 Power before moving away.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-06-25"
+  },
+  {
+    "locationDefId": "BlackVortex",
+    "slug": "black-vortex",
+    "name": "Black Vortex",
+    "description": "Your next play at Black Vortex turns into a randomly chosen 6-Cost card.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-06-25"
+  },
+  {
+    "locationDefId": "CastleZemo",
+    "slug": "castle-zemo",
+    "name": "Castle Zemo",
+    "description": "Your opponent takes control of the next card you play at Castle Zemo.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-06-25"
+  },
+  {
+    "locationDefId": "FiskTower",
+    "slug": "fisk-tower",
+    "name": "Fisk Tower",
+    "description": "Moving a card into Fisk Tower reduces its Power by 4.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2024-01-09"
+  },
+  {
+    "locationDefId": "Sakaar",
+    "slug": "sakaar",
+    "name": "Sakaar",
+    "description": "At the end of this turn, Sakaar puts one card from each player's hand into play here.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2023-02-21"
+  },
+  {
+    "locationDefId": "CrimsonCosmos",
+    "slug": "crimson-cosmos",
+    "name": "Crimson Cosmos",
+    "description": "Cards currently costing 1, 2 or 3 Energy are blocked from being played at Crimson Cosmos.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-10-04"
+  },
+  {
+    "locationDefId": "HellfireClub",
+    "slug": "hellfire-club",
+    "name": "Hellfire Club",
+    "description": "You cannot play a card at Hellfire Club if its current cost is 1 Energy.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-10-04"
+  },
+  {
+    "locationDefId": "TheBigHouse",
+    "slug": "the-big-house",
+    "name": "The Big House",
+    "description": "You cannot play cards at The Big House while they cost 4, 5 or 6 Energy.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-10-04"
+  },
+  {
+    "locationDefId": "Attilan",
+    "slug": "attilan",
+    "name": "Attilan",
+    "description": "At the end of turn 3, each player shuffles their hand back into their deck and draws three cards.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-09-20"
+  },
+  {
+    "locationDefId": "Necrosha",
+    "slug": "necrosha",
+    "name": "Necrosha",
+    "description": "Each card at Necrosha has 2 less Power.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-09-20"
+  },
+  {
+    "locationDefId": "StarlightCitadel",
+    "slug": "starlight-citadel",
+    "name": "Starlight Citadel",
+    "description": "The locations trade positions once turn 4 ends.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-06-29"
+  },
+  {
+    "locationDefId": "DeathsDomain",
+    "slug": "deaths-domain",
+    "name": "Death's Domain",
+    "description": "Death's Domain destroys each card after it is played there.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-06-29"
+  },
+  {
+    "locationDefId": "TheIceBox",
+    "slug": "the-ice-box",
+    "name": "The Ice Box",
+    "description": "Each player has one card in hand become 1 Energy more expensive.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-06-29"
+  },
+  {
+    "locationDefId": "Knowhere",
+    "slug": "knowhere",
+    "name": "Knowhere",
+    "description": "Cards at Knowhere cannot trigger On Reveal abilities.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-06-29"
+  },
+  {
+    "locationDefId": "MirrorDimension",
+    "slug": "mirror-dimension",
+    "name": "Mirror Dimension",
+    "description": "On turn 4, Mirror Dimension becomes a copy of another location in the match.",
+    "rarity": null,
+    "difficulty": null,
+    "status": "released",
+    "lastChangedPatch": "2022-06-29"
   }
 ]

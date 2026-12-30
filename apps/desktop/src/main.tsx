@@ -1,9 +1,12 @@
-import { getCard } from "@opensnaptracker/cards";
+import { getCard, isKnownCardId } from "@opensnaptracker/cards";
 import {
   type Match,
+  matchSchema,
   parseState,
   type Snapshot,
   type StateFiles,
+  unknownCollectionIds,
+  unknownMatchIds,
   upload,
 } from "@opensnaptracker/tracker-core";
 import { Brand, disclaimer } from "@opensnaptracker/ui";
@@ -13,10 +16,46 @@ import { useCallback, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./style.css";
 
-const salt = localStorage.getItem("salt") ?? crypto.randomUUID();
-localStorage.setItem("salt", salt);
+function installationSalt() {
+  const fresh = crypto.randomUUID();
+  try {
+    const saved = localStorage.getItem("salt");
+    if (saved && saved.length >= 32) return saved;
+    localStorage.setItem("salt", fresh);
+  } catch {
+    // Keep the salt stable for this session when storage is unavailable.
+  }
+  return fresh;
+}
+const salt = installationSalt();
+function readHistory(): Match[] | null {
+  try {
+    const rows: unknown = JSON.parse(localStorage.getItem("matches") ?? "[]");
+    if (!Array.isArray(rows)) return null;
+    // Reconcile old card IDs without applying the seven-day upload window.
+    return rows.slice(0, 500).flatMap((row) => {
+      const match = matchSchema.safeParse(row);
+      return match.success ? [match.data] : [];
+    });
+  } catch {
+    return null;
+  }
+}
+const savedHistory = readHistory();
 function names(ids: string[]) {
-  return ids.map((id) => getCard(id)?.name ?? id).join(" · ") || "None yet";
+  return (
+    ids.map((id) => (isKnownCardId(id) ? getCard(id)?.name : `${id} (unrecognized)`)).join(" · ") ||
+    "None yet"
+  );
+}
+function PendingCards({ ids }: { ids: string[] }) {
+  if (!ids.length) return null;
+  return (
+    <details>
+      <summary>Awaiting catalog update ({ids.length})</summary>
+      {ids.join(" · ")}
+    </details>
+  );
 }
 function App() {
   const [state, set] = useState<Snapshot>(),
@@ -25,7 +64,17 @@ function App() {
     [token, key] = useState(""),
     [overlay, pin] = useState(false),
     [notice, say] = useState("");
-  const [history, save] = useState<Match[]>(() => JSON.parse(localStorage.getItem("matches") ?? "[]"));
+  const [history, save] = useState<Match[]>(savedHistory ?? []);
+  const [sessionOnly, setSessionOnly] = useState(savedHistory === null);
+  useEffect(() => {
+    if (history === savedHistory || savedHistory === null) return;
+    try {
+      localStorage.setItem("matches", JSON.stringify(history));
+      setSessionOnly(false);
+    } catch {
+      setSessionOnly(true);
+    }
+  }, [history]);
   const watch = useCallback(async (pick: boolean) => {
     try {
       report(await invoke<string>("watch", { pick }));
@@ -41,24 +90,27 @@ function App() {
       if (current !== last) return;
       set(s);
       const m = s.match;
-      if (m)
-        save((prev) => {
-          const list = [m, ...prev.filter((x) => x.playedAt !== m.playedAt)].slice(0, 500);
-          localStorage.setItem("matches", JSON.stringify(list));
-          return list;
-        });
+      if (m) save((prev) => [m, ...prev.filter((x) => x.playedAt !== m.playedAt)].slice(0, 500));
     });
     stop.then(() => watch(false)).catch(() => report("Open in the desktop app to watch files."));
     return () => {
-      stop.then((fn) => fn());
+      stop.then(
+        (fn) => fn(),
+        () => {},
+      );
     };
   }, [watch]);
   async function send(kind: "collection" | "matches") {
     if (!state) return;
     try {
-      say(
-        (await upload(state, { optIn, token, kind })) ? "Sent." : "Enable uploads and enter a token first.",
-      );
+      const sent = await upload(state, {
+        optIn,
+        token,
+        kind,
+        onAccepted: ({ catalogPending }) =>
+          say(catalogPending ? "Received. Some card IDs are awaiting a catalog update." : "Sent."),
+      });
+      if (!sent) say("Enable uploads and enter a token first.");
     } catch (e) {
       say(String(e));
     }
@@ -103,6 +155,7 @@ function App() {
             <h2>
               {state?.owned.length ?? 0} cards · {state?.decks.length ?? 0} decks
             </h2>
+            {state && <PendingCards ids={unknownCollectionIds(state)} />}
             {state?.decks.map((deck) => (
               <p key={deck.join(",")}>{names(deck)}</p>
             ))}
@@ -113,19 +166,26 @@ function App() {
           </section>
           <section>
             <small>Match history · Last 500</small>
+            {sessionOnly && (
+              <p role="alert">Can’t save match history. New matches are kept for this session only.</p>
+            )}
             {history.length === 0 && <p>No supported results recorded yet.</p>}
             {history.map((m) => (
-              <p key={m.playedAt}>
-                {new Date(m.playedAt).toLocaleString()} · {m.won ? "Win" : "Loss or tie"} · {m.cubesDelta}{" "}
-                cubes
-              </p>
+              <div key={m.playedAt}>
+                <p>
+                  {new Date(m.playedAt).toLocaleString()} · {m.won ? "Win" : "Loss or tie"} · {m.cubesDelta}{" "}
+                  cubes
+                </p>
+                <PendingCards ids={unknownMatchIds(m)} />
+              </div>
             ))}
           </section>
           <section>
             <small>Private by default</small>
             <p>
               Uploads are manual. A match includes a salted hash of available player identifiers, cards, time
-              and results. Collection sync sends card IDs only. The hosted service is pending.
+              and results. Collection sync sends card IDs only. Both include unrecognized card IDs. The hosted
+              service is pending.
             </p>
             <label>
               <input

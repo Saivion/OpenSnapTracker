@@ -1,7 +1,9 @@
-import { getCard, idSchema } from "@opensnaptracker/cards";
+import { canonicalCardId, idSchema, isCollectibleCardId, isKnownCardId } from "@opensnaptracker/cards";
 import { z } from "zod";
 export const schemaVersion = 1;
-const card = idSchema.refine((id) => getCard(id)?.cardDefId === id, "Unknown CardDefId");
+// Catalog coverage may lag a release. Validate syntax now and check coverage
+// separately so a new card cannot erase an otherwise valid match.
+const card = idSchema.transform(canonicalCardId);
 const unique = (xs: string[]) => xs.length === new Set(xs).size;
 const digest = z.string().regex(/^[a-f0-9]{64}$/);
 export const collectionSchema = z.strictObject({
@@ -39,6 +41,23 @@ export const matchSchema = z
       ctx.addIssue({ code: "custom", message: "Conflicting outcome" });
   });
 export type Match = z.infer<typeof matchSchema>;
+export type Collection = z.infer<typeof collectionSchema>;
+// Generated cards are valid in reveals and turns, but not in a starting deck.
+export function unknownCollectionIds(collection: Pick<Collection, "owned">): string[] {
+  return [...new Set(collection.owned.filter((id) => !isCollectibleCardId(id)))];
+}
+export function unknownMatchIds(match: Pick<Match, "playerCards" | "opponentRevealed" | "turns">): string[] {
+  const seen = [
+    ...match.opponentRevealed,
+    ...(match.turns ?? []).flatMap(({ played, drawn }) => [...played, ...drawn]),
+  ];
+  return [
+    ...new Set([
+      ...unknownCollectionIds({ owned: match.playerCards }),
+      ...seen.filter((id) => !isKnownCardId(id)),
+    ]),
+  ];
+}
 export function validateUpload(input: unknown, now = Date.now()) {
   return matchSchema
     .refine((m) => {
@@ -59,7 +78,7 @@ const list = (v: unknown): unknown[] =>
   Array.isArray(v) ? v : Array.isArray(row(v).$values) ? (row(v).$values as unknown[]) : [];
 const ids = (v: unknown) =>
   list(v).flatMap((x) => {
-    const id = idSchema.safeParse(typeof x === "string" ? x : row(x).CardDefId);
+    const id = card.safeParse(typeof x === "string" ? x : row(x).CardDefId);
     return id.success ? [id.data] : [];
   });
 function state(value: unknown) {
@@ -124,7 +143,12 @@ export async function parseState(files: StateFiles, salt: string) {
 export type Snapshot = Awaited<ReturnType<typeof parseState>>;
 export async function upload(
   snapshot: Snapshot,
-  options: { optIn: boolean; token: string; kind: "matches" | "collection" },
+  options: {
+    optIn: boolean;
+    token: string;
+    kind: "matches" | "collection";
+    onAccepted?: (receipt: { catalogPending: boolean }) => void;
+  },
   send: typeof fetch = fetch,
 ) {
   if (!options.optIn || !options.token.trim()) return false;
@@ -141,5 +165,9 @@ export async function upload(
     body: JSON.stringify(payload.data),
   });
   if (!response.ok) throw new Error(`Upload failed (${response.status})`);
+  if (options.onAccepted) {
+    const receipt = row(await response.json().catch(() => null));
+    options.onAccepted({ catalogPending: receipt.catalog_pending === true });
+  }
   return true;
 }

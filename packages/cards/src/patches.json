@@ -3,19 +3,22 @@
     "patchId": "2026-12-17",
     "kind": "ota",
     "releasedAt": "2026-12-17",
-    "notesUrl": "https://marvelsnap.com/balance-update-december-17-2026/"
+    "notesUrl": "https://marvelsnap.com/balance-update-december-17-2026/",
+    "notesSha256": "723583e5dee6c78287f80a72624af00c36a8b5294adcf3e8f0a33c52168c1aea"
   },
   {
     "patchId": "2026-12-15",
     "kind": "patch",
     "releasedAt": "2026-12-15",
-    "notesUrl": "https://marvelsnap.com/patch-notes-december-15-2026/"
+    "notesUrl": "https://marvelsnap.com/patch-notes-december-15-2026/",
+    "notesSha256": "87957898a9827edf1870cb92c975644417fbe3ba6d90eba5352a63b4568c3b21"
   },
   {
     "patchId": "2026-12-03",
     "kind": "ota",
     "releasedAt": "2026-12-03",
-    "notesUrl": "https://marvelsnap.com/balance-update-december-03-2026/"
+    "notesUrl": "https://marvelsnap.com/balance-update-december-03-2026/",
+    "notesSha256": "ba9656e384958c8ef67b488ec41190e532a6d98c768da8113b8ef24ecd549437"
   },
   {
     "patchId": "2026-11-12",
@@ -30,10 +33,112 @@
     "notesUrl": "https://marvelsnap.com/balance-update-october-29-2026/"
   },
   {
+    "patchId": "2026-10-15",
+    "kind": "ota",
+    "releasedAt": "2026-10-15",
+    "notesUrl": "https://marvelsnap.com/balance-update-october-15-2026/"
+  },
+  {
+    "patchId": "2026-10-01",
+    "kind": "ota",
+    "releasedAt": "2026-10-01",
+    "notesUrl": "https://marvelsnap.com/balance-update-october-1-2026/"
+  },
+  {
+    "patchId": "2026-09-10",
+    "kind": "ota",
+    "releasedAt": "2026-09-10",
+    "notesUrl": "https://marvelsnap.com/balance-update-september-10-2026/"
+  },
+  {
+    "patchId": "2026-08-27",
+    "kind": "ota",
+    "releasedAt": "2026-08-27",
+    "notesUrl": "https://marvelsnap.com/balance-update-august-27-2026/"
+  },
+  {
+    "patchId": "2026-08-13",
+    "kind": "ota",
+    "releasedAt": "2026-08-13",
+    "notesUrl": "https://marvelsnap.com/balance-update-august-13-2026/"
+  },
+  {
+    "patchId": "2026-07-16",
+    "kind": "ota",
+    "releasedAt": "2026-07-16",
+    "notesUrl": "https://marvelsnap.com/balance-update-july-16-2026/"
+  },
+  {
+    "patchId": "2025-12-18",
+    "kind": "ota",
+    "releasedAt": "2025-12-18",
+    "notesUrl": "https://marvelsnap.com/balance-update-december-18-2025/"
+  },
+  {
+    "patchId": "2025-11-20",
+    "kind": "ota",
+    "releasedAt": "2025-11-20",
+    "notesUrl": "https://marvelsnap.com/balance-updates-november-20-2025/"
+  },
+  {
+    "patchId": "2025-10-30",
+    "kind": "ota",
+    "releasedAt": "2025-10-30",
+    "notesUrl": "https://marvelsnap.com/balance-updates-october-30-2025/"
+  },
+  {
+    "patchId": "2025-10-16",
+    "kind": "ota",
+    "releasedAt": "2025-10-16",
+    "notesUrl": "https://marvelsnap.com/balance-updates-october-16-2025/"
+  },
+  {
+    "patchId": "2025-09-25",
+    "kind": "ota",
+    "releasedAt": "2025-09-25",
+    "notesUrl": "https://marvelsnap.com/balance-updates-september-25-2025/"
+  },
+  {
+    "patchId": "2025-03-04",
+    "kind": "patch",
+    "releasedAt": "2025-03-04",
+    "notesUrl": "https://marvelsnap.com/patch-notes-march-4-2025/"
+  },
+  {
+    "patchId": "2025-01-30",
+    "kind": "ota",
+    "releasedAt": "2025-01-30",
+    "notesUrl": "https://marvelsnap.com/january-30th-balance-updates/"
+  },
+  {
+    "patchId": "2024-11-12",
+    "kind": "patch",
+    "releasedAt": "2024-11-12",
+    "notesUrl": "https://marvelsnap.com/patch-notes-november-12th-2024/"
+  },
+  {
     "patchId": "2024-08-20",
     "kind": "patch",
     "releasedAt": "2024-08-20",
     "notesUrl": "https://marvelsnap.com/patch-notes-august-20th-2024/"
+  },
+  {
+    "patchId": "2024-07-30",
+    "kind": "patch",
+    "releasedAt": "2024-07-30",
+    "notesUrl": "https://marvelsnap.com/patch-notes-july-30-2024/"
+  },
+  {
+    "patchId": "2024-06-25",
+    "kind": "patch",
+    "releasedAt": "2024-06-25",
+    "notesUrl": "https://marvelsnap.com/patch-notes-june-25-2024/"
+  },
+  {
+    "patchId": "2024-06-13",
+    "kind": "ota",
+    "releasedAt": "2024-06-13",
+    "notesUrl": "https://marvelsnap.com/june-13th-balance-updates/"
   },
   {
     "patchId": "2024-05-23",
@@ -46,5 +151,35 @@
     "kind": "ota",
     "releasedAt": "2024-01-18",
     "notesUrl": "https://marvelsnap.com/january-18th-balance-updates/"
+  },
+  {
+    "patchId": "2024-01-09",
+    "kind": "patch",
+    "releasedAt": "2024-01-09",
+    "notesUrl": "https://marvelsnap.com/patch-notes-jan-09-2024/"
+  },
+  {
+    "patchId": "2023-02-21",
+    "kind": "patch",
+    "releasedAt": "2023-02-21",
+    "notesUrl": "https://marvelsnap.com/patch-notes-february-21-2023/"
+  },
+  {
+    "patchId": "2022-10-04",
+    "kind": "patch",
+    "releasedAt": "2022-10-04",
+    "notesUrl": "https://marvelsnap.com/patch-notes-october-4-2022/"
+  },
+  {
+    "patchId": "2022-09-20",
+    "kind": "patch",
+    "releasedAt": "2022-09-20",
+    "notesUrl": "https://marvelsnap.com/patch-notes-september-20-2022/"
+  },
+  {
+    "patchId": "2022-06-29",
+    "kind": "patch",
+    "releasedAt": "2022-06-29",
+    "notesUrl": "https://marvelsnap.com/patch-notes-june-29-2022/"
   }
 ]
